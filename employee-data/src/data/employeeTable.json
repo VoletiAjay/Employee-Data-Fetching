@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Ravi", "role": "Developer", "salary": 30000 },
+  { "id": 2, "name": "Sita", "role": "Designer", "salary": 28000 },
+  { "id": 3, "name": "Arjun", "role": "Tester", "salary": 25000 },
+  { "id": 4, "name": "Meena", "role": "HR", "salary": 32000 },
+  { "id": 5, "name": "Kiran", "role": "Developer", "salary": 35000 },
+  { "id": 6, "name": "Anu", "role": "Manager", "salary": 50000 },
+  { "id": 7, "name": "Raj", "role": "Support", "salary": 22000 },
+  { "id": 8, "name": "Priya", "role": "Admin", "salary": 27000 },
+  { "id": 9, "name": "Vamsi", "role": "Developer", "salary": 40000 },
+  { "id": 10, "name": "Hema", "role": "Designer", "salary": 30000 }
+]

@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Ajay", "role": "Frontend Developer" },
+  { "id": 2, "name": "Sai", "role": "Backend Developer" },
+  { "id": 3, "name": "Ravi", "role": "UI Developer" },
+  { "id": 4, "name": "Hema", "role": "React Developer" },
+  { "id": 5, "name": "Kiran", "role": "Backend Developer" },
+  { "id": 6, "name": "Anu", "role": "Tester" },
+  { "id": 7, "name": "Vamsi", "role": "Designer" },
+  { "id": 8, "name": "Priya", "role": "HR" },
+  { "id": 9, "name": "Raj", "role": "Support" },
+  { "id": 10, "name": "Meena", "role": "Manager" }
+]
